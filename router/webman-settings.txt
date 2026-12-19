@@ -1,0 +1,13 @@
+webMAN MOD configuration checklist / Lista ustawien (not a binary config)
+Reference version / Wersja referencyjna: 1.47.50
+Scan for content / Skanowanie zawartosci:
+  PS3ISO scanning: enabled
+  NET0 (PS3NETSRV #1): enabled
+  Host: 192.168.1.1 (example router LAN IP / przykladowy IP routera)
+  Port: 38008
+  Remote root: /net0
+Console IP example / Przykladowy IP PS3: 192.168.1.50
+Setup:   http://192.168.1.50/setup.ps3
+Browse:  http://192.168.1.50/net0/
+Refresh: http://192.168.1.50/refresh.ps3
+Do not copy this text to PS3 system files. / Nie podmieniaj nim plikow systemowych PS3.
