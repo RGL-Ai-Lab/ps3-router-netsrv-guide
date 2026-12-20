@@ -173,3 +173,8 @@ Test końcowy: jeden obraz widoczny w /net0/PS3ISO, montuje się i uruchamia na 
 - [Specyfikacja ASUS TUF-BE3600](https://www.asus.com/pl/networking-iot-servers/wifi-routers/asus-gaming-routers/tuf-gaming-be3600/techspec/), [oficjalna instrukcja SMB po polsku](https://rog.asus.com/pl/support/faq/1011279/)
 
 Korzystaj wyłącznie z własnych legalnych kopii i homebrew, zgodnie z prawem. Repozytorium nie zawiera gier, kluczy, haseł ani prywatnych konfiguracji RGL. RGL nie jest autorem ps3netsrv ani webMAN MOD. Pakiet upstream deklaruje GPLv3; program pobierany jest bezpośrednio od autora wydania. Skrypty uogólniono na podstawie działającej konfiguracji. Zakres weryfikacji: [VALIDATION.md](VALIDATION.md).
+
+
+## Opcjonalna hibernacja dysku USB
+
+[Konfiguracja i kwalifikacja natywnego mechanizmu ASUS](HDD-HIBERNATION.pl.md). Mechaniczne uśpienie i wybudzenie pozostają niezweryfikowane.
