@@ -171,3 +171,8 @@ Final check: one ISO is visible in /net0/PS3ISO, mounts in XMB, launches, and SM
 - [ASUS BE3600 specifications](https://www.asus.com/networking-iot-servers/wifi-routers/asus-gaming-routers/tuf-gaming-be3600/techspec/) and [official SMB setup](https://www.asus.com/support/faq/1011279/)
 
 Use only your own lawfully made backups/homebrew, consistent with local law. No game images, keys, private router configuration or passwords are included. RGL does not claim authorship of ps3netsrv or webMAN MOD. The upstream IPK reports GPLv3; its program is downloaded directly from the original release, not redistributed here. The scripts are derived from RGL's tested setup, generalized and checked off-device; different firmware may behave differently. See [VALIDATION.md](VALIDATION.md) for what was and was not tested.
+
+
+## Optional USB HDD hibernation
+
+[Native ASUS USB idle configuration and qualification](HDD-HIBERNATION.md) · [Polski](HDD-HIBERNATION.pl.md). Physical standby and wake-up remain unverified.
